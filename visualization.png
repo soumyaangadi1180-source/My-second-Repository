@@ -1,0 +1,10 @@
+visualizations/
+    gold_price_trend.png
+    moving_average.png
+    monthly_returns.png
+    yearly_comparison.png
+    return_distribution.png
+
+reports/
+    monthly_analysis.csv
+    yearly_analysis.csv
